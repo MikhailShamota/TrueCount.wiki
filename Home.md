@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/0BzEG1aR75XIERnRGTWpHSDZZcUk/view?usp=sharing)
+![Branches between groups of nodes](https://github.com/MikhailShamota/TrueCount/blob/master/docs/img/branches.png?raw=true)
